@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mother of Ice-cream Kolkata | Party Orders & Mojito Service</title>
+<meta name="description" content="Mother of Ice-cream in Kolkata offers 13 premium ice cream flavors for party orders, plus live mojito & mocktail service for events. Order Banana Split, Hot Chocolate Fudge, Tutti Frutti & more. Call +91 9007819261.">
+<meta name="keywords" content="ice cream, ice cream party order, party order ice cream, mojito service, mother of ice cream kolkata, ice cream party order kolkata, mocktail service kolkata">
+<meta property="og:title" content="Mother of Ice-cream Kolkata | Party Orders & Mojito Service">
+<meta property="og:description" content="13 premium ice cream flavors, party orders & live mojito service in Kolkata.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FF4FA3">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<meta property="og:image" content="assets/logo.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FoodEstablishment",
+  "name": "Mother of Ice-cream",
+  "telephone": "+91 9007819261",
+  "address": { "@type": "PostalAddress", "addressLocality": "Kolkata", "addressRegion": "WB", "addressCountry": "IN" },
+  "geo": { "@type": "GeoCoordinates", "latitude": 22.5726, "longitude": 88.3639 },
+  "servesCuisine": "Ice Cream, Mocktails, Desserts",
+  "priceRange": "₹100-₹300",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Party Order & Mojito Service",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ice Cream Party Order" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mojito Service" } }
+    ]
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FFF8F3;
+    --raspberry:#FF4FA3;
+    --mango:#FFA23E;
+    --mint:#3FBFA6;
+    --cocoa:#4A2E23;
+    --ink:#2B1C16;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Manrope',sans-serif;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  h1,h2,h3{font-family:'Bricolage Grotesque',serif;font-weight:800;line-height:1.05;letter-spacing:-0.02em;}
+  .mono{font-family:'JetBrains Mono',monospace;}
+  a{text-decoration:none;color:inherit;}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,248,243,0.9);backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(74,46,35,0.08);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1120px;margin:0 auto;}
+  .logo{font-family:'Bricolage Grotesque',serif;font-weight:800;font-size:1.3rem;color:var(--cocoa);}
+  .logo span{color:var(--raspberry);}
+  .logo-mark{display:flex;align-items:center;}
+  .logo-mark img{height:52px;width:52px;border-radius:50%;object-fit:cover;}
+  .nav-links{display:flex;gap:32px;font-weight:500;font-size:0.95rem;}
+  .nav-links a:hover{color:var(--raspberry);}
+  .call-btn{
+    background:var(--raspberry);color:#fff;padding:10px 20px;border-radius:100px;
+    font-weight:700;font-size:0.9rem;white-space:nowrap;
+  }
+  .menu-toggle{display:none;font-size:1.5rem;background:none;border:none;cursor:pointer;color:var(--cocoa);}
+
+  /* Hero */
+  .hero{
+    padding:100px 24px 80px;position:relative;overflow:hidden;
+    background:radial-gradient(circle at 80% 0%, rgba(255,79,163,0.12), transparent 55%),
+               radial-gradient(circle at 10% 30%, rgba(63,191,166,0.14), transparent 45%);
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:center;}
+  .eyebrow{
+    display:inline-block;font-family:'JetBrains Mono',monospace;font-size:0.8rem;font-weight:500;
+    color:var(--mint);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:16px;
+  }
+  .hero h1{font-size:clamp(2.4rem,5vw,3.6rem);color:var(--cocoa);margin-bottom:20px;}
+  .hero h1 em{font-style:normal;color:var(--raspberry);}
+  .hero p{font-size:1.1rem;max-width:480px;color:#5a453b;margin-bottom:32px;}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;}
+  .btn-primary{background:var(--cocoa);color:#fff;padding:14px 28px;border-radius:100px;font-weight:700;}
+  .btn-secondary{border:2px solid var(--cocoa);color:var(--cocoa);padding:12px 26px;border-radius:100px;font-weight:700;}
+  .btn-primary:hover{background:var(--raspberry);}
+
+  /* scoop stack graphic */
+  .scoops{position:relative;height:360px;display:flex;align-items:flex-end;justify-content:center;}
+  .scoop{position:absolute;border-radius:50%;box-shadow:inset -10px -14px 0 rgba(0,0,0,0.08);}
+  .scoop.s1{width:220px;height:220px;background:var(--raspberry);bottom:140px;z-index:3;}
+  .scoop.s2{width:240px;height:240px;background:var(--mango);bottom:40px;z-index:2;}
+  .scoop.s3{width:260px;height:130px;border-radius:50% 50% 40% 40%;background:var(--cocoa);bottom:0;z-index:1;}
+  .cherry{position:absolute;width:26px;height:26px;background:#C21E56;border-radius:50%;top:6px;left:50%;transform:translateX(-50%);z-index:4;}
+
+  section{padding:80px 24px;}
+  .section-head{text-align:center;max-width:600px;margin:0 auto 48px;}
+  .section-head .eyebrow{display:block;margin-bottom:10px;}
+  .section-head h2{font-size:clamp(1.8rem,3.5vw,2.6rem);color:var(--cocoa);}
+
+  /* Menu grid */
+  .menu-grid{
+    max-width:1120px;margin:0 auto;
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;
+  }
+  .flavor-card{
+    background:#fff;border-radius:16px;padding:20px 22px;
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+    border:1px solid rgba(74,46,35,0.08);transition:transform .2s, box-shadow .2s;
+  }
+  .flavor-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(74,46,35,0.08);}
+  .flavor-card .name{font-weight:700;color:var(--cocoa);font-size:1rem;}
+  .flavor-card .price{font-family:'JetBrains Mono',monospace;font-weight:700;color:var(--raspberry);white-space:nowrap;}
+
+  .order-note{text-align:center;margin-top:32px;color:#5a453b;}
+  .order-note a{color:var(--raspberry);font-weight:700;}
+
+  /* Party order + Mojito sections */
+  .split{
+    background:var(--cocoa);color:#FFF3E9;
+  }
+  .split .section-head h2{color:#fff;}
+  .split .section-head .eyebrow{color:var(--mango);}
+  .feature-grid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .feature-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:26px;}
+  .feature-card h3{font-size:1.1rem;margin-bottom:10px;color:var(--mango);}
+  .feature-card p{font-size:0.95rem;color:#E8D9CE;}
+
+  .mojito-grid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+  .mojito-card{
+    background:#fff;border-radius:20px;padding:32px;border:1px solid rgba(74,46,35,0.08);
+  }
+  .mojito-card .tag{font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--mint);text-transform:uppercase;letter-spacing:0.06em;}
+  .mojito-card h3{color:var(--cocoa);font-size:1.4rem;margin:10px 0 12px;}
+  .mojito-card p{color:#5a453b;font-size:0.98rem;}
+
+  .gallery-grid{
+    max-width:1120px;margin:0 auto;
+    display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+  }
+  .gallery-grid img{
+    width:100%;height:280px;object-fit:cover;border-radius:16px;
+    border:1px solid rgba(74,46,35,0.08);
+  }
+  @media (max-width:860px){
+    .gallery-grid{grid-template-columns:1fr;}
+    .gallery-grid img{height:220px;}
+  }
+
+  footer{background:var(--ink);color:#D9C7BC;padding:56px 24px 32px;}
+  .footer-inner{max-width:1120px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:32px;}
+  .footer-inner h3{color:#fff;margin-bottom:12px;font-size:1.2rem;}
+  .footer-inner a{color:#D9C7BC;}
+  .footer-inner a:hover{color:var(--raspberry);}
+  .foot-bottom{max-width:1120px;margin:40px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,0.1);font-size:0.85rem;color:#9c8a7f;text-align:center;}
+
+  @media (max-width:860px){
+    .hero-inner{grid-template-columns:1fr;}
+    .scoops{height:260px;order:-1;}
+    .feature-grid{grid-template-columns:1fr;}
+    .mojito-grid{grid-template-columns:1fr;}
+    .nav-links{display:none;}
+    .menu-toggle{display:block;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="#" class="logo-mark"><img src="assets/logo.png" alt="Mother of Ice-cream logo"></a>
+    <nav class="nav-links">
+      <a href="#menu">Menu</a>
+      <a href="#party-order">Party Orders</a>
+      <a href="#mojito">Mojito Service</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="call-btn" href="tel:+919007819261">Call to Order</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">Kolkata · Mallickpur & beyond</span>
+      <h1>Handcrafted ice cream for every <em>party</em>, every occasion.</h1>
+      <p>13 signature flavors, fresh mojitos & mocktails, delivered to your celebration across Kolkata. Order by phone, pay by Google Pay or PhonePe.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="tel:+919007819261">Call +91 90078 19261</a>
+        <a class="btn-secondary" href="#menu">View Menu</a>
+      </div>
+    </div>
+    <div class="scoops">
+      <div class="cherry"></div>
+      <div class="scoop s1"></div>
+      <div class="scoop s2"></div>
+      <div class="scoop s3"></div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="section-head">
+    <span class="eyebrow mono">The Menu</span>
+    <h2>13 flavors, made for sharing</h2>
+  </div>
+  <div class="menu-grid">
+    <div class="flavor-card"><span class="name">Banana Split</span><span class="price">₹150</span></div>
+    <div class="flavor-card"><span class="name">Cola Float with Ice-cream</span><span class="price">₹250</span></div>
+    <div class="flavor-card"><span class="name">Cold Coffee with Ice-cream</span><span class="price">₹280</span></div>
+    <div class="flavor-card"><span class="name">Chocolate</span><span class="price">₹100</span></div>
+    <div class="flavor-card"><span class="name">Fresh Lime Soda with Mint</span><span class="price">₹180</span></div>
+    <div class="flavor-card"><span class="name">Fruit Salad with Ice-cream</span><span class="price">₹200</span></div>
+    <div class="flavor-card"><span class="name">Hot Chocolate Fudge</span><span class="price">₹190</span></div>
+    <div class="flavor-card"><span class="name">Orange Blossom Mocktail</span><span class="price">₹170</span></div>
+    <div class="flavor-card"><span class="name">Pineapple Blossom Mocktail</span><span class="price">₹200</span></div>
+    <div class="flavor-card"><span class="name">Special of the Day</span><span class="price">₹300</span></div>
+    <div class="flavor-card"><span class="name">Tutti Frutti</span><span class="price">₹140</span></div>
+    <div class="flavor-card"><span class="name">Vanilla with Hot Chocolate Sauce</span><span class="price">₹240</span></div>
+    <div class="flavor-card"><span class="name">Vanilla</span><span class="price">₹120</span></div>
+  </div>
+  <p class="order-note">Prices per serving. Bulk & party discounts available — <a href="tel:+919007819261">call to ask</a>.</p>
+</section>
+
+<section id="party-order" class="split">
+  <div class="section-head">
+    <span class="eyebrow mono">Party Orders</span>
+    <h2>Ice cream party order, sorted for you</h2>
+  </div>
+  <div class="feature-grid">
+    <div class="feature-card">
+      <h3>Any flavor, any group size</h3>
+      <p>Pick from all 13 flavors for your birthday, get-together, or celebration — mix and match for the whole party.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Delivered to your venue</h3>
+      <p>Serving Mallickpur and greater Kolkata, with home delivery so your party order arrives fresh and on time.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Easy to book</h3>
+      <p>Call or WhatsApp us with your flavors and headcount. Pay via Google Pay or PhonePe, no fuss.</p>
+    </div>
+  </div>
+</section>
+
+<section id="mojito">
+  <div class="section-head">
+    <span class="eyebrow mono">Mojito Service</span>
+    <h2>Fresh mojitos, your way</h2>
+  </div>
+  <div class="mojito-grid">
+    <div class="mojito-card">
+      <span class="tag">Format 01</span>
+      <h3>Live Mojito Counter</h3>
+      <p>Our team sets up a live mojito & mocktail bar right at your venue, mixing drinks fresh in front of your guests — a hit at birthdays, weddings, and corporate events.</p>
+    </div>
+    <div class="mojito-card">
+      <span class="tag">Format 02</span>
+      <h3>Pre-Made Delivery</h3>
+      <p>Prefer convenience? We prepare fresh mojitos and mocktails — Orange Blossom, Pineapple Blossom, Fresh Lime Soda with Mint — and deliver them ready to serve.</p>
+    </div>
+  </div>
+  <p class="order-note" style="color:#5a453b;">Book mojito service for your next event — <a href="tel:+919007819261">+91 90078 19261</a></p>
+</section>
+
+<section id="gallery">
+  <div class="section-head">
+    <span class="eyebrow mono">From Real Parties</span>
+    <h2>Fresh off the last event</h2>
+  </div>
+  <div class="gallery-grid">
+    <img src="assets/gallery-1.jpg" alt="Ice cream party cups with wafer sticks and pomegranate topping, set up for a Kolkata party order" loading="lazy">
+    <img src="assets/gallery-2.jpg" alt="Ice cream party cups ready to serve at a Kolkata event, party order setup" loading="lazy">
+    <img src="assets/gallery-3.jpg" alt="Fresh fruit counter with papaya, pomegranate and grapes for party ice cream toppings" loading="lazy">
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="footer-inner">
+    <div>
+      <h3>Mother of Ice-cream</h3>
+      <p>Mallickpur, Kolkata, West Bengal</p>
+    </div>
+    <div>
+      <h3>Order</h3>
+      <p><a href="tel:+919007819261">+91 90078 19261</a></p>
+      <p>Google Pay &amp; PhonePe accepted</p>
+    </div>
+    <div>
+      <h3>Hours</h3>
+      <p>Open daily for orders</p>
+    </div>
+  </div>
+  <div class="foot-bottom">© 2026 Mother of Ice-cream, Kolkata. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
